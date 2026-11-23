@@ -1,0 +1,10 @@
+
+### VS Code ###
+.vscode/
+
+### MacOS ###
+**/.DS_Store
+
+Teeth Segmentation JSON/
+Teeth Segmentation PNG/
+
