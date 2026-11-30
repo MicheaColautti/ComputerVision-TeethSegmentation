@@ -1,0 +1,28 @@
+
+INSTALLA TENSFLOW METAL
+
+Per presentazione:
+
+Maschera binaria
+
+Scelta 200 punti, e densità (img. 77)
+
+Tabellina con intensità
+Istogramma delle intensità + immagine istogramma
+Patch disegnate (forzare punto su dente in caso)
+
+Featurre (extra)
+
+Confronto con radmom forest e accuratezza EVIDENZIARE
+
+CNN (che aumenta bene)
+
+
+
+-------
+far scorrere una patch 65x65 su tutta l'immagine (random) 
+
+
+Prima shiftando di 65 patch. su un'immagine del dataset (visualizzare immagine risultante come scala di grigi con valori di accuratezza).
+
+Poi shiftando di 1px, magari provando su immagine esterna.
